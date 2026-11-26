@@ -2,11 +2,11 @@
 <html lang="en">
   <head>
 
-    <title>Vanit · Lichen, the IoT orchestrator for industrial sites</title>
+    <title>Vanit · Lichen, the IoT orchestrator for industrial and small sites</title>
 
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Vanit builds Lichen, an IoT orchestrator that reads industrial devices, keeps their history, raises alarms and automates the work of a site, on your own infrastructure.">
+    <meta name="description" content="Vanit builds Lichen, an IoT orchestrator that reads devices, keeps their history, raises alarms and automates the work of a site: on your own infrastructure for industrial sites, or on one small box for a cold room, a dairy or a farm.">
 
     <link rel="alternate" hreflang="en" href="https://www.vanit.co/">
     <link rel="alternate" hreflang="pt-BR" href="https://www.vanit.co/pt-br/">
@@ -28,6 +28,7 @@
         <a href="/" class="shrink-0"><img class="w-150 md:w-170" src="/static/images/vanit-logo.svg" alt="Vanit" width="170" height="28" /></a>
         <nav class="hidden items-center gap-32 md:flex">
           <a class="nav-link" href="#lichen">Lichen</a>
+          <a class="nav-link" href="#box">Box</a>
           <a class="nav-link" href="#delivery">Delivery</a>
           <a class="nav-link" href="#company">Company</a>
         </nav>
@@ -43,9 +44,9 @@
         <div class="lg:col-span-6 xl:col-span-5">
           <span class="eyebrow">Industrial software since 2008</span>
           <h1 class="heading mt-20 text-4xl lg:text-[44px]">Every field device, read, recorded and put to work.</h1>
-          <p class="lead mt-24">Vanit builds Lichen, an IoT orchestrator that reads your equipment, keeps its history, raises its alarms and runs the work your site needs done, on your own infrastructure.</p>
+          <p class="lead mt-24">Vanit builds Lichen, an IoT orchestrator that reads your equipment, keeps its history, raises its alarms and runs the work your site needs done, on your own infrastructure, or on one small box at the site.</p>
           <div class="mt-36 flex flex-wrap gap-12">
-            <a href="#lichen" class="btn btn-primary">Discover Lichen</a>
+            <a href="#editions" class="btn btn-primary">Discover Lichen</a>
             <a href="#contact" class="btn btn-ghost">Talk to us</a>
           </div>
         </div>
@@ -74,8 +75,42 @@
             <p class="mt-8 text-sm leading-relaxed text-muted">Every alarm journaled and measured against ISA-18.2 and EEMUA 191.</p>
           </div>
           <div class="bg-white px-8 py-32 lg:px-28">
-            <h3 class="text-lg font-bold text-navy">Enrolled by QR code</h3>
-            <p class="mt-8 text-sm leading-relaxed text-muted">A one-time QR code installs and enrols an edge gateway with one line, and remote upgrades roll back on their own.</p>
+            <h3 class="text-lg font-bold text-navy">A box for small sites</h3>
+            <p class="mt-8 text-sm leading-relaxed text-muted">The whole of Lichen on a Raspberry Pi 5 or a mini PC, set up from a phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="editions" class="section bg-white">
+      <div class="section-content py-80 md:py-112">
+        <div class="max-w-[720px]">
+          <span class="eyebrow">Two editions</span>
+          <h2 class="heading mt-16 text-3xl md:text-4xl">One platform, from a fuel terminal to a cold room</h2>
+          <p class="lead mt-20">The same Lichen reads, records, alarms and acts in both. What changes is where it runs, who installs it and how it is paid for.</p>
+        </div>
+        <div class="mt-48 grid gap-24 lg:grid-cols-2">
+          <div class="edition">
+            <span class="edition-tag">Industrial edition</span>
+            <h3 class="mt-8">Lichen for industrial sites</h3>
+            <p>Plants, terminals and utilities with hundreds of devices, and the SCADA, ERP and BI in front of them.</p>
+            <ul class="ticks">
+              <li>Installed on your servers or in your private cloud, with edge gateways at each site</li>
+              <li>Commissioned, integrated and operated by Vanit's engineers</li>
+              <li>A flat price per site, with nothing to count</li>
+            </ul>
+            <a class="edition-link" href="#lichen">What Lichen does &rarr;</a>
+          </div>
+          <div class="edition edition-box">
+            <span class="edition-tag">Box edition</span>
+            <h3 class="mt-8">Lichen Box for small sites</h3>
+            <p>Cold rooms, dairies and milk-tank cooling, poultry and pig houses, irrigation and pumping, greenhouses, small food plants and a site's energy bill.</p>
+            <ul class="ticks">
+              <li>One small computer at the site holds all of it, and decides with no internet</li>
+              <li>Installed by its owner or a local electrician, set up from a phone</li>
+              <li>Sold once, with a small subscription</li>
+            </ul>
+            <a class="edition-link" href="#box">Meet the box &rarr;</a>
           </div>
         </div>
       </div>
@@ -87,7 +122,7 @@
         <div class="max-w-[720px]">
           <span class="eyebrow">Lichen</span>
           <h2 class="heading mt-16 text-3xl md:text-4xl">One platform beneath your operations</h2>
-          <p class="lead mt-20">Lichen sits between your devices and your business systems. It keeps the connections, the history, the alarms and the automation running, and answers every system in front of it through one API.</p>
+          <p class="lead mt-20">Lichen sits between your devices and your business systems. It keeps the connections, the history, the alarms and the automation running, and answers every system in front of it through one API. Every feature below runs in both editions.</p>
         </div>
 
         <div class="frame mt-48 md:mt-56">
@@ -101,7 +136,7 @@
             <p class="lead mt-12 text-base">Read PLCs, meters and brokers over the protocols the plant already speaks, from the server or from an edge gateway at the site.</p>
             <ul class="ticks mt-24">
               <li>Modbus TCP and RTU, OPC UA, EtherNet/IP, Siemens S7, MQTT with Sparkplug B, BACnet/IP, DNP3, SNMP and HTTP APIs</li>
-              <li>Edge gateways installed with one line, upgraded remotely, rolled back on failure</li>
+              <li>Edge gateways installed with one line or a QR code, upgraded remotely, rolled back on failure</li>
               <li>Every link measured: uptime, response time and failed reads</li>
             </ul>
           </div>
@@ -183,13 +218,88 @@
       </div>
     </section>
 
+    <section id="box" class="section box-section on-dark">
+      <div class="section-content py-80 md:py-112">
+
+        <div class="grid items-center gap-56 lg:grid-cols-12 lg:gap-64">
+          <div class="lg:col-span-6">
+            <span class="eyebrow">Lichen Box</span>
+            <h2 class="heading mt-16 text-3xl md:text-4xl">The whole of Lichen on one small computer at the site</h2>
+            <p class="lead mt-20">The box reads the site's devices, keeps their history, decides and alerts with no internet, and tells your phone. A cold room never fails without someone knowing, and the inspector's records write themselves.</p>
+            <ul class="ticks mt-28">
+              <li>A Raspberry Pi 5 or an x86 mini PC, on Debian 12 or Raspberry Pi OS</li>
+              <li>Controllers and meters on RS-485 through a USB adapter, Shelly relays and probes over Wi-Fi, on the box's own broker behind a password</li>
+              <li>The server, its database and the gateway installed by one script, with nothing else to set up</li>
+            </ul>
+            <div class="mt-36 flex flex-wrap gap-12">
+              <a href="https://wa.me/5531984567068?text=I%20would%20like%20to%20know%20more%20about%20the%20Lichen%20Box" target="_blank" rel="noopener" class="btn btn-primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Talk to us about a box</a>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="box-art" role="img" aria-label="Illustration: a phone told of a cold room's alarm by the box, and the box itself">
+              <div class="phone">
+                <div class="phone-screen">
+                  <div class="phone-status"><span>03:12</span><i></i><span>87%</span></div>
+                  <div class="chat-head">
+                    <div class="avatar"><i></i></div>
+                    <div><b>Dairy · cold rooms</b><span>Lichen Box</span></div>
+                  </div>
+                  <div class="msg msg-alarm"><b>Alarm · Cold room 2</b>9.4 °C, above 7 °C for 10 minutes.<time>03:02</time></div>
+                  <div class="msg msg-warn"><b>Not acknowledged</b>Nobody answered in 10 minutes: telling the manager.<time>03:12</time></div>
+                  <div class="msg-actions"><span>Acknowledge</span><span>Silence 1 h</span></div>
+                  <div class="msg msg-reply">Acknowledged by Ana: door was open, closed now.<time>03:14</time></div>
+                </div>
+              </div>
+              <div class="box-unit">
+                <div class="box-leds"><span><i></i>PWR</span><span><i></i>RUN</span><span><i></i>NET</span></div>
+                <div class="box-label">
+                  <b>Lichen Box</b>
+                  <span class="mono">Pi 5 · RS-485 · MQTT</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-72 grid gap-24 sm:grid-cols-2 lg:grid-cols-3 md:mt-96">
+          <div class="card">
+            <h3>Set up from a phone</h3>
+            <p>Name the site, take the phone's time zone, and add the devices the box finds on Wi-Fi and on its RS-485 line, or choose them from the catalogue.</p>
+          </div>
+          <div class="card">
+            <h3>Decides without internet</h3>
+            <p>Alarms, escalation and actuators held to their safe limits are all decided on the box. When the power drops, when it came back and how the tank warmed are kept as proof.</p>
+          </div>
+          <div class="card">
+            <h3>Told on your phone</h3>
+            <p>Alarms go to a Telegram group or to your own WhatsApp. Acknowledge or silence one with a thumb, and approve a write that waits for a person. The box is reached from anywhere through a secure tunnel.</p>
+          </div>
+          <div class="card">
+            <h3>Records for the inspector</h3>
+            <p>Each month's temperature report, as a PDF to sign and a CSV, and a log of every reading and every act that shows if anyone changed it.</p>
+          </div>
+          <div class="card">
+            <h3>Devices of any maker</h3>
+            <p>A catalogue of ready profiles: Eastron and Kron meters, a WEG inverter, Shelly relays and probes, Tasmota and ESPHome. Added in one step.</p>
+          </div>
+          <div class="card">
+            <h3>Backed up and upgraded on its own</h3>
+            <p>A backup every night to a USB disk, encrypted with your passphrase, and upgrades that go back to the release before when the new one does not stay up.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
     <section id="delivery" class="section bg-white">
       <div class="section-content py-80 md:py-112">
         <div class="max-w-[720px]">
           <span class="eyebrow">Delivery</span>
-          <h2 class="heading mt-16 text-3xl md:text-4xl">Installed on your infrastructure. Operated by us.</h2>
+          <h2 class="heading mt-16 text-3xl md:text-4xl">Delivered the way your site needs</h2>
         </div>
-        <div class="mt-48 grid gap-24 sm:grid-cols-2 lg:grid-cols-4">
+
+        <h3 class="subhead mt-48">Industrial: installed on your infrastructure, operated by us</h3>
+        <div class="mt-20 grid gap-24 sm:grid-cols-2 lg:grid-cols-4">
           <div class="card">
             <h3>Your network, your data</h3>
             <p>One installation per customer, on premises or in your private cloud. Gateways only dial out: no inbound ports at the site.</p>
@@ -205,6 +315,26 @@
           <div class="card">
             <h3>Predictable pricing</h3>
             <p>A flat price per site. No devices, points or messages to count.</p>
+          </div>
+        </div>
+
+        <h3 class="subhead mt-56">Box: installed by its owner, one box a site</h3>
+        <div class="mt-20 grid gap-24 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="card card-box">
+            <h3>Installed by you</h3>
+            <p>The owner or a local electrician plugs it in and sets it up from a phone. No visit from us is needed.</p>
+          </div>
+          <div class="card card-box">
+            <h3>Sold once</h3>
+            <p>The box is bought once. A small subscription pays for upgrades, the device catalogue, reaching the box from anywhere, and support.</p>
+          </div>
+          <div class="card card-box">
+            <h3>Your data on your box</h3>
+            <p>The history is kept on the box, at the site, not in anybody's cloud. What it sends out is the alarms you ask it to.</p>
+          </div>
+          <div class="card card-box">
+            <h3>Co-ops and integrators</h3>
+            <p>Many farms or houses on one central server with a small gateway at each, and each farm's people seeing only their own.</p>
           </div>
         </div>
       </div>
@@ -242,7 +372,7 @@
       <div class="section-content flex flex-col items-start justify-between gap-32 py-72 md:flex-row md:items-center">
         <div>
           <h2 class="heading text-3xl">Let's talk about your site.</h2>
-          <p class="lead mt-12">Tell us what you need to connect, record or automate.</p>
+          <p class="lead mt-12">Tell us what you need to connect, record or automate, from a plant to a cold room.</p>
         </div>
         <div class="flex shrink-0 flex-wrap gap-12">
           <a href="https://wa.me/5531984567068?text=I%20would%20like%20to%20know%20more%20about%20the%20Lichen%20suite" target="_blank" rel="noopener" class="btn btn-primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Chat on WhatsApp</a>
@@ -255,7 +385,7 @@
       <div class="section-content grid gap-40 py-56 md:grid-cols-12">
         <div class="md:col-span-6">
           <img class="w-150" src="/static/images/vanit-logo-light.svg" alt="Vanit" width="150" height="25" />
-          <p class="mt-16 max-w-[360px] text-[#a9b6cc]">Industrial software and Lichen, the IoT orchestrator for industrial sites.</p>
+          <p class="mt-16 max-w-[360px] text-[#a9b6cc]">Industrial software, and Lichen, the IoT orchestrator for industrial sites and for small ones on a box.</p>
         </div>
         <div class="md:col-span-3">
           <div class="font-semibold text-white">Lichen</div>
@@ -265,6 +395,7 @@
             <li><a class="footer-link" href="#alarms">Alarms</a></li>
             <li><a class="footer-link" href="#condition">Condition</a></li>
             <li><a class="footer-link" href="#automation">Automation</a></li>
+            <li><a class="footer-link" href="#box">Lichen Box</a></li>
           </ul>
         </div>
         <div class="md:col-span-3">

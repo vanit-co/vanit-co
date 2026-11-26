@@ -2,11 +2,11 @@
 <html lang="pt-BR">
   <head>
 
-    <title>Vanit · Lichen, o orquestrador IoT para a indústria</title>
+    <title>Vanit · Lichen, o orquestrador IoT para a indústria e para pequenas operações</title>
 
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A Vanit desenvolve o Lichen, um orquestrador IoT que coleta dados de equipamentos industriais, armazena o histórico, gera alarmes e automatiza rotinas, na sua própria infraestrutura.">
+    <meta name="description" content="A Vanit desenvolve o Lichen, um orquestrador IoT que coleta dados de equipamentos, armazena o histórico, gera alarmes e automatiza rotinas: na sua própria infraestrutura para a indústria, ou em um pequeno box para câmaras frias, laticínios e propriedades rurais.">
 
     <link rel="alternate" hreflang="en" href="https://www.vanit.co/">
     <link rel="alternate" hreflang="pt-BR" href="https://www.vanit.co/pt-br/">
@@ -28,6 +28,7 @@
         <a href="/pt-br/" class="shrink-0"><img class="w-150 md:w-170" src="/static/images/vanit-logo.svg" alt="Vanit" width="170" height="28" /></a>
         <nav class="hidden items-center gap-32 md:flex">
           <a class="nav-link" href="#lichen">Lichen</a>
+          <a class="nav-link" href="#box">Box</a>
           <a class="nav-link" href="#delivery">Implantação</a>
           <a class="nav-link" href="#company">Empresa</a>
         </nav>
@@ -43,9 +44,9 @@
         <div class="lg:col-span-6 xl:col-span-5">
           <span class="eyebrow">Software industrial desde 2008</span>
           <h1 class="heading mt-20 text-4xl lg:text-[44px]">Sua planta conectada, monitorada e automatizada.</h1>
-          <p class="lead mt-24">A Vanit desenvolve o Lichen, um orquestrador IoT que coleta dados dos seus equipamentos, armazena o histórico, gera alarmes e automatiza as rotinas da sua planta, tudo na sua própria infraestrutura.</p>
+          <p class="lead mt-24">A Vanit desenvolve o Lichen, um orquestrador IoT que coleta dados dos seus equipamentos, armazena o histórico, gera alarmes e automatiza as rotinas da sua operação, na sua própria infraestrutura ou em um pequeno box instalado no local.</p>
           <div class="mt-36 flex flex-wrap gap-12">
-            <a href="#lichen" class="btn btn-primary">Conheça o Lichen</a>
+            <a href="#editions" class="btn btn-primary">Conheça o Lichen</a>
             <a href="#contact" class="btn btn-ghost">Fale conosco</a>
           </div>
         </div>
@@ -74,8 +75,42 @@
             <p class="mt-8 text-sm leading-relaxed text-muted">Todos os alarmes registrados e avaliados conforme a ISA-18.2 e a EEMUA 191.</p>
           </div>
           <div class="bg-white px-8 py-32 lg:px-28">
-            <h3 class="text-lg font-bold text-navy">Instalação por QR code</h3>
-            <p class="mt-8 text-sm leading-relaxed text-muted">Um QR code de uso único instala e registra um gateway de borda com um único comando, e atualizações com falha são revertidas automaticamente.</p>
+            <h3 class="text-lg font-bold text-navy">Um box para pequenas operações</h3>
+            <p class="mt-8 text-sm leading-relaxed text-muted">O Lichen inteiro em um Raspberry Pi 5 ou em um mini PC, configurado pelo celular.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="editions" class="section bg-white">
+      <div class="section-content py-80 md:py-112">
+        <div class="max-w-[720px]">
+          <span class="eyebrow">Duas edições</span>
+          <h2 class="heading mt-16 text-3xl md:text-4xl">Uma plataforma, do terminal de combustíveis à câmara fria</h2>
+          <p class="lead mt-20">O mesmo Lichen coleta, registra, alarma e atua nas duas. O que muda é onde ele roda, quem o instala e como ele é cobrado.</p>
+        </div>
+        <div class="mt-48 grid gap-24 lg:grid-cols-2">
+          <div class="edition">
+            <span class="edition-tag">Edição industrial</span>
+            <h3 class="mt-8">Lichen para a indústria</h3>
+            <p>Plantas, terminais e utilidades com centenas de equipamentos, e o SCADA, o ERP e o BI que dependem deles.</p>
+            <ul class="ticks">
+              <li>Instalado nos seus servidores ou na sua nuvem privada, com gateways de borda em cada planta</li>
+              <li>Comissionado, integrado e operado pelos engenheiros da Vanit</li>
+              <li>Preço fixo por planta, sem nada para contar</li>
+            </ul>
+            <a class="edition-link" href="#lichen">O que o Lichen faz &rarr;</a>
+          </div>
+          <div class="edition edition-box">
+            <span class="edition-tag">Edição box</span>
+            <h3 class="mt-8">Lichen Box para pequenas operações</h3>
+            <p>Câmaras frias, laticínios e resfriadores de leite, aviários e granjas de suínos, irrigação e bombeamento, estufas, pequenas agroindústrias e a conta de energia.</p>
+            <ul class="ticks">
+              <li>Um pequeno computador no local faz tudo, e decide mesmo sem internet</li>
+              <li>Instalado pelo próprio dono ou por um eletricista da região, configurado pelo celular</li>
+              <li>Vendido uma vez, com uma pequena assinatura</li>
+            </ul>
+            <a class="edition-link" href="#box">Conheça o box &rarr;</a>
           </div>
         </div>
       </div>
@@ -87,7 +122,7 @@
         <div class="max-w-[720px]">
           <span class="eyebrow">Lichen</span>
           <h2 class="heading mt-16 text-3xl md:text-4xl">Uma plataforma que sustenta a sua operação</h2>
-          <p class="lead mt-20">O Lichen conecta seus equipamentos aos seus sistemas corporativos. Mantém as conexões, o histórico, os alarmes e a automação funcionando, e entrega tudo isso aos outros sistemas por uma única API.</p>
+          <p class="lead mt-20">O Lichen conecta seus equipamentos aos seus sistemas corporativos. Mantém as conexões, o histórico, os alarmes e a automação funcionando, e entrega tudo isso aos outros sistemas por uma única API. Tudo o que está abaixo funciona nas duas edições.</p>
         </div>
 
         <div class="frame mt-48 md:mt-56">
@@ -101,7 +136,7 @@
             <p class="lead mt-12 text-base">Colete dados de CLPs, medidores e brokers pelos protocolos que a planta já usa, a partir do servidor ou de um gateway de borda instalado em campo.</p>
             <ul class="ticks mt-24">
               <li>Modbus TCP e RTU, OPC UA, EtherNet/IP, Siemens S7, MQTT com Sparkplug B, BACnet/IP, DNP3, SNMP e APIs HTTP</li>
-              <li>Gateways de borda instalados com um único comando e atualizados remotamente, com rollback automático em caso de falha</li>
+              <li>Gateways de borda instalados com um único comando ou um QR code e atualizados remotamente, com rollback automático em caso de falha</li>
               <li>Cada comunicação monitorada: disponibilidade, tempo de resposta e falhas de leitura</li>
             </ul>
           </div>
@@ -183,13 +218,88 @@
       </div>
     </section>
 
+    <section id="box" class="section box-section on-dark">
+      <div class="section-content py-80 md:py-112">
+
+        <div class="grid items-center gap-56 lg:grid-cols-12 lg:gap-64">
+          <div class="lg:col-span-6">
+            <span class="eyebrow">Lichen Box</span>
+            <h2 class="heading mt-16 text-3xl md:text-4xl">O Lichen inteiro em um pequeno computador no local</h2>
+            <p class="lead mt-20">O box lê os equipamentos do local, guarda o histórico, decide e avisa mesmo sem internet, e chama você no celular. A câmara fria nunca falha sem que alguém saiba, e os registros para a fiscalização se fazem sozinhos.</p>
+            <ul class="ticks mt-28">
+              <li>Um Raspberry Pi 5 ou um mini PC x86, com Debian 12 ou Raspberry Pi OS</li>
+              <li>Controladores e medidores na linha RS-485 por um adaptador USB, relés e sondas Shelly pelo Wi-Fi, no broker do próprio box, protegido por senha</li>
+              <li>O servidor, o banco de dados e o gateway instalados por um único script, sem mais nada para configurar</li>
+            </ul>
+            <div class="mt-36 flex flex-wrap gap-12">
+              <a href="https://wa.me/5531984567068?text=Gostaria%20de%20saber%20mais%20sobre%20o%20Lichen%20Box" target="_blank" rel="noopener" class="btn btn-primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Fale conosco sobre o box</a>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="box-art" role="img" aria-label="Ilustração: um celular avisado pelo box de um alarme na câmara fria, e o próprio box">
+              <div class="phone">
+                <div class="phone-screen">
+                  <div class="phone-status"><span>03:12</span><i></i><span>87%</span></div>
+                  <div class="chat-head">
+                    <div class="avatar"><i></i></div>
+                    <div><b>Laticínio · câmaras frias</b><span>Lichen Box</span></div>
+                  </div>
+                  <div class="msg msg-alarm"><b>Alarme · Câmara 2</b>9,4 °C, acima de 7 °C há 10 minutos.<time>03:02</time></div>
+                  <div class="msg msg-warn"><b>Sem reconhecimento</b>Ninguém respondeu em 10 minutos: avisando o gerente.<time>03:12</time></div>
+                  <div class="msg-actions"><span>Reconhecer</span><span>Silenciar 1 h</span></div>
+                  <div class="msg msg-reply">Reconhecido por Ana: a porta estava aberta, já fechei.<time>03:14</time></div>
+                </div>
+              </div>
+              <div class="box-unit">
+                <div class="box-leds"><span><i></i>PWR</span><span><i></i>RUN</span><span><i></i>NET</span></div>
+                <div class="box-label">
+                  <b>Lichen Box</b>
+                  <span class="mono">Pi 5 · RS-485 · MQTT</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-72 grid gap-24 sm:grid-cols-2 lg:grid-cols-3 md:mt-96">
+          <div class="card">
+            <h3>Configure pelo celular</h3>
+            <p>Dê um nome ao local, use o fuso horário do celular e adicione os equipamentos que o box encontra no Wi-Fi e na linha RS-485, ou escolha-os no catálogo.</p>
+          </div>
+          <div class="card">
+            <h3>Decide sem internet</h3>
+            <p>Alarmes, escalonamento e atuadores mantidos nos seus limites seguros são decididos no próprio box. Quando a energia cai, a hora da queda, a da volta e o quanto o tanque esquentou ficam guardados como prova.</p>
+          </div>
+          <div class="card">
+            <h3>Avisos no celular</h3>
+            <p>Os alarmes chegam a um grupo do Telegram ou ao seu próprio WhatsApp. Reconheça ou silencie com um toque, e aprove um comando que espera por uma pessoa. O box é acessado de qualquer lugar por um túnel seguro.</p>
+          </div>
+          <div class="card">
+            <h3>Registros para a fiscalização</h3>
+            <p>O relatório mensal de temperaturas, em PDF para assinar e em CSV, e um registro de cada leitura e de cada ação que mostra se alguém o alterou.</p>
+          </div>
+          <div class="card">
+            <h3>Equipamentos de qualquer fabricante</h3>
+            <p>Um catálogo de perfis prontos: medidores Eastron e Kron, inversor WEG, relés e sondas Shelly, Tasmota e ESPHome. Adicionados em um passo.</p>
+          </div>
+          <div class="card">
+            <h3>Backup e atualização sozinhos</h3>
+            <p>Backup toda noite em um disco USB, criptografado com a sua senha, e atualizações que voltam para a versão anterior quando a nova não se mantém no ar.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
     <section id="delivery" class="section bg-white">
       <div class="section-content py-80 md:py-112">
         <div class="max-w-[720px]">
           <span class="eyebrow">Implantação</span>
-          <h2 class="heading mt-16 text-3xl md:text-4xl">Instalado na sua infraestrutura. Operado por nós.</h2>
+          <h2 class="heading mt-16 text-3xl md:text-4xl">Implantado do jeito que a sua operação precisa</h2>
         </div>
-        <div class="mt-48 grid gap-24 sm:grid-cols-2 lg:grid-cols-4">
+
+        <h3 class="subhead mt-48">Indústria: instalado na sua infraestrutura, operado por nós</h3>
+        <div class="mt-20 grid gap-24 sm:grid-cols-2 lg:grid-cols-4">
           <div class="card">
             <h3>Sua rede, seus dados</h3>
             <p>Uma instalação dedicada por cliente, on-premise ou na sua nuvem privada. Os gateways só fazem conexões de saída: nenhuma porta de entrada aberta na planta.</p>
@@ -205,6 +315,26 @@
           <div class="card">
             <h3>Preço previsível</h3>
             <p>Preço fixo por planta, sem cobrança por equipamento, tag ou mensagem.</p>
+          </div>
+        </div>
+
+        <h3 class="subhead mt-56">Box: instalado pelo dono, um box por local</h3>
+        <div class="mt-20 grid gap-24 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="card card-box">
+            <h3>Instalado por você</h3>
+            <p>O dono ou um eletricista da região liga o box e o configura pelo celular. Não é preciso uma visita nossa.</p>
+          </div>
+          <div class="card card-box">
+            <h3>Comprado uma vez</h3>
+            <p>O box é comprado uma vez. Uma pequena assinatura cobre as atualizações, o catálogo de equipamentos, o acesso de qualquer lugar e o suporte.</p>
+          </div>
+          <div class="card card-box">
+            <h3>Seus dados no seu box</h3>
+            <p>O histórico fica no box, no local, e não na nuvem de ninguém. O que sai dele são os alarmes que você pedir.</p>
+          </div>
+          <div class="card card-box">
+            <h3>Cooperativas e integradoras</h3>
+            <p>Várias propriedades ou galpões em um servidor central, com um pequeno gateway em cada uma, e o pessoal de cada propriedade vendo só a sua.</p>
           </div>
         </div>
       </div>
@@ -242,7 +372,7 @@
       <div class="section-content flex flex-col items-start justify-between gap-32 py-72 md:flex-row md:items-center">
         <div>
           <h2 class="heading text-3xl">Vamos conversar sobre o seu projeto?</h2>
-          <p class="lead mt-12">Conte para nós o que você precisa conectar, monitorar ou automatizar.</p>
+          <p class="lead mt-12">Conte para nós o que você precisa conectar, monitorar ou automatizar, da planta industrial à câmara fria.</p>
         </div>
         <div class="flex shrink-0 flex-wrap gap-12">
           <a href="https://wa.me/5531984567068?text=Gostaria%20de%20saber%20mais%20sobre%20a%20su%C3%ADte%20Lichen" target="_blank" rel="noopener" class="btn btn-primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Conversar no WhatsApp</a>
@@ -255,7 +385,7 @@
       <div class="section-content grid gap-40 py-56 md:grid-cols-12">
         <div class="md:col-span-6">
           <img class="w-150" src="/static/images/vanit-logo-light.svg" alt="Vanit" width="150" height="25" />
-          <p class="mt-16 max-w-[360px] text-[#a9b6cc]">Software industrial e o Lichen, o orquestrador IoT para a indústria.</p>
+          <p class="mt-16 max-w-[360px] text-[#a9b6cc]">Software industrial, e o Lichen, o orquestrador IoT para a indústria e, em um box, para pequenas operações.</p>
         </div>
         <div class="md:col-span-3">
           <div class="font-semibold text-white">Lichen</div>
@@ -265,6 +395,7 @@
             <li><a class="footer-link" href="#alarms">Alarmes</a></li>
             <li><a class="footer-link" href="#condition">Condição</a></li>
             <li><a class="footer-link" href="#automation">Automação</a></li>
+            <li><a class="footer-link" href="#box">Lichen Box</a></li>
           </ul>
         </div>
         <div class="md:col-span-3">
