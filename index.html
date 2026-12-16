@@ -6,7 +6,7 @@
 
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Vanit builds Lichen, an IoT orchestrator that reads devices, keeps their history, raises alarms and automates the work of a site: on your own infrastructure for industrial sites, or on one small box for a cold room, a dairy or a farm.">
+    <meta name="description" content="Vanit builds Lichen, an IoT orchestrator that reads devices and cameras, keeps their history, raises alarms and automates the work of a site: on your own infrastructure for industrial sites, or on one small box for a cold room, a dairy or a farm.">
 
     <link rel="alternate" hreflang="en" href="https://www.vanit.co/">
     <link rel="alternate" hreflang="pt-BR" href="https://www.vanit.co/pt-br/">
@@ -44,7 +44,7 @@
         <div class="lg:col-span-6 xl:col-span-5">
           <span class="eyebrow">Industrial software since 2008</span>
           <h1 class="heading mt-20 text-4xl lg:text-[44px]">Every field device, read, recorded and put to work.</h1>
-          <p class="lead mt-24">Vanit builds Lichen, an IoT orchestrator that reads your equipment, keeps its history, raises its alarms and runs the work your site needs done, on your own infrastructure, or on one small box at the site.</p>
+          <p class="lead mt-24">Vanit builds Lichen, an IoT orchestrator that reads your equipment and cameras, keeps their history, raises its alarms and runs the work your site needs done, on your own infrastructure, or on one small box at the site.</p>
           <div class="mt-36 flex flex-wrap gap-12">
             <a href="#editions" class="btn btn-primary">Discover Lichen</a>
             <a href="#contact" class="btn btn-ghost">Talk to us</a>
@@ -53,7 +53,7 @@
         <div class="lg:col-span-6 xl:col-span-7">
           <div class="frame frame-dark">
             <div class="frame-bar"><span></span><span></span><span></span></div>
-            <img src="/static/images/lichen/dashboard.webp" width="1600" height="1000" alt="The Lichen dashboard: open alarms with their trends, events of the day, alarms per day and the assets with their live values" />
+            <img src="/static/images/lichen/dashboard.webp" width="1500" height="784" alt="The Lichen dashboard: what is in alarm now with its trend, the energy of the day, what Lichen did today and the events of the last 24 hours" />
           </div>
         </div>
       </div>
@@ -215,6 +215,42 @@
           </div>
         </div>
 
+        <div id="vision" class="mt-80 grid items-center gap-40 md:mt-112 lg:grid-cols-12 lg:gap-64">
+          <div class="lg:order-2 lg:col-span-5">
+            <h3 class="heading text-2xl">Cameras that count</h3>
+            <p class="lead mt-12 text-base">Lichen watches a site's cameras where they are read, and keeps what they see as points, so the alarms, history and jobs above work on them unchanged. It runs on the server, on an edge gateway or on the box, with a detector of open licence.</p>
+            <ul class="ticks mt-24">
+              <li>People and vehicles counted in zones and across lines, with how long the longest has waited; a far zone is looked at closely</li>
+              <li>An alarm carries the picture of its moment, and a wrong one is kept to teach the next model</li>
+              <li>A model of the site's own, trained from its own pictures in the console and compared with the one in use before the switch</li>
+              <li>A camera covered, out of focus or turned away is reported; posters, screens and reflections can be ignored</li>
+            </ul>
+          </div>
+          <div class="lg:order-1 lg:col-span-7">
+            <div class="frame"><div class="frame-bar"><span></span><span></span><span></span></div>
+              <img loading="lazy" src="/static/images/lichen/camera.webp" width="1242" height="655" alt="A camera at a junction counted live: cars waiting in a zone and cars and motorcycles crossing a line, each count a point" />
+            </div>
+            <p class="mt-10 text-xs text-muted">Video: Amada44, <a class="underline" href="https://commons.wikimedia.org/wiki/File:A_intersection_with_traffic_in_Chiang_Mai,_Thailand.ogv" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons. The picture above is under the same licence.</p>
+          </div>
+        </div>
+
+        <div id="console" class="mt-80 grid items-center gap-40 md:mt-112 lg:grid-cols-12 lg:gap-64">
+          <div class="lg:col-span-5">
+            <h3 class="heading text-2xl">An operator's view, in Portuguese and English</h3>
+            <p class="lead mt-12 text-base">Values are pushed to the screen as they are read, and colour is kept for state alone, as ISA-101 asks, so an alarm is the one thing that stands out.</p>
+            <ul class="ticks mt-24">
+              <li>The site's plan or photo, with its points on it and their alarms</li>
+              <li>A wall mode that turns through dashboards and plans on a control room's screen</li>
+              <li>Every page in Portuguese and English, by the browser's language</li>
+            </ul>
+          </div>
+          <div class="lg:col-span-7">
+            <div class="frame"><div class="frame-bar"><span></span><span></span><span></span></div>
+              <img loading="lazy" src="/static/images/lichen/plan.webp" width="1242" height="760" alt="A treatment works' plan with its live values on it: pumps, filters, tanks and the main incomer, two of them in alarm" />
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -261,7 +297,7 @@
           </div>
         </div>
 
-        <div class="mt-72 grid gap-24 sm:grid-cols-2 lg:grid-cols-3 md:mt-96">
+        <div class="mt-72 grid gap-24 sm:grid-cols-2 lg:grid-cols-4 md:mt-96">
           <div class="card">
             <h3>Set up from a phone</h3>
             <p>Name the site, take the phone's time zone, and add the devices the box finds on Wi-Fi and on its RS-485 line, or choose them from the catalogue.</p>
@@ -285,6 +321,14 @@
           <div class="card">
             <h3>Backed up and upgraded on its own</h3>
             <p>A backup every night to a USB disk, encrypted with your passphrase, and upgrades that go back to the release before when the new one does not stay up.</p>
+          </div>
+          <div class="card">
+            <h3>Watches itself</h3>
+            <p>Its disk, memory and temperature are points with alarms, like any device's. A watchdog restarts it if it hangs, and it is tested by being killed again and again while it writes.</p>
+          </div>
+          <div class="card">
+            <h3>Sees with its cameras</h3>
+            <p>The same cameras and counting as the server, installed with one more word to the install script, and run on the box itself.</p>
           </div>
         </div>
 
@@ -395,6 +439,8 @@
             <li><a class="footer-link" href="#alarms">Alarms</a></li>
             <li><a class="footer-link" href="#condition">Condition</a></li>
             <li><a class="footer-link" href="#automation">Automation</a></li>
+            <li><a class="footer-link" href="#vision">Cameras</a></li>
+            <li><a class="footer-link" href="#console">Console</a></li>
             <li><a class="footer-link" href="#box">Lichen Box</a></li>
           </ul>
         </div>

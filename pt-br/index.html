@@ -6,7 +6,7 @@
 
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A Vanit desenvolve o Lichen, um orquestrador IoT que coleta dados de equipamentos, armazena o histórico, gera alarmes e automatiza rotinas: na sua própria infraestrutura para a indústria, ou em um pequeno box para câmaras frias, laticínios e propriedades rurais.">
+    <meta name="description" content="A Vanit desenvolve o Lichen, um orquestrador IoT que coleta dados de equipamentos e câmeras, armazena o histórico, gera alarmes e automatiza rotinas: na sua própria infraestrutura para a indústria, ou em um pequeno box para câmaras frias, laticínios e propriedades rurais.">
 
     <link rel="alternate" hreflang="en" href="https://www.vanit.co/">
     <link rel="alternate" hreflang="pt-BR" href="https://www.vanit.co/pt-br/">
@@ -44,7 +44,7 @@
         <div class="lg:col-span-6 xl:col-span-5">
           <span class="eyebrow">Software industrial desde 2008</span>
           <h1 class="heading mt-20 text-4xl lg:text-[44px]">Sua planta conectada, monitorada e automatizada.</h1>
-          <p class="lead mt-24">A Vanit desenvolve o Lichen, um orquestrador IoT que coleta dados dos seus equipamentos, armazena o histórico, gera alarmes e automatiza as rotinas da sua operação, na sua própria infraestrutura ou em um pequeno box instalado no local.</p>
+          <p class="lead mt-24">A Vanit desenvolve o Lichen, um orquestrador IoT que coleta dados dos seus equipamentos e câmeras, armazena o histórico, gera alarmes e automatiza as rotinas da sua operação, na sua própria infraestrutura ou em um pequeno box instalado no local.</p>
           <div class="mt-36 flex flex-wrap gap-12">
             <a href="#editions" class="btn btn-primary">Conheça o Lichen</a>
             <a href="#contact" class="btn btn-ghost">Fale conosco</a>
@@ -53,7 +53,7 @@
         <div class="lg:col-span-6 xl:col-span-7">
           <div class="frame frame-dark">
             <div class="frame-bar"><span></span><span></span><span></span></div>
-            <img src="/static/images/lichen/dashboard.webp" width="1600" height="1000" alt="O painel do Lichen: alarmes ativos com suas tendências, eventos do dia, alarmes por dia e os ativos com seus valores em tempo real" />
+            <img src="/static/images/lichen/dashboard-pt.webp" width="1500" height="784" alt="O painel do Lichen: o que está em alarme agora com sua tendência, a energia do dia, o que o Lichen fez hoje e os eventos das últimas 24 horas" />
           </div>
         </div>
       </div>
@@ -215,6 +215,42 @@
           </div>
         </div>
 
+        <div id="vision" class="mt-80 grid items-center gap-40 md:mt-112 lg:grid-cols-12 lg:gap-64">
+          <div class="lg:order-2 lg:col-span-5">
+            <h3 class="heading text-2xl">Câmeras que contam</h3>
+            <p class="lead mt-12 text-base">O Lichen acompanha as câmeras do local onde elas são lidas e guarda o que elas veem como tags, então os alarmes, o histórico e as rotinas acima funcionam sobre elas sem mudar nada. Roda no servidor, em um gateway de borda ou no box, com um detector de licença aberta.</p>
+            <ul class="ticks mt-24">
+              <li>Pessoas e veículos contados em zonas e ao cruzar linhas, com o tempo de espera do mais antigo; uma zona distante é vista de perto</li>
+              <li>O alarme leva a imagem do seu momento, e um alarme falso é guardado para ensinar o próximo modelo</li>
+              <li>Um modelo do próprio local, treinado com as suas imagens no console e comparado com o modelo em uso antes da troca</li>
+              <li>Uma câmera coberta, fora de foco ou virada é avisada; cartazes, telas e reflexos podem ser ignorados</li>
+            </ul>
+          </div>
+          <div class="lg:order-1 lg:col-span-7">
+            <div class="frame"><div class="frame-bar"><span></span><span></span><span></span></div>
+              <img loading="lazy" src="/static/images/lichen/camera-pt.webp" width="1242" height="655" alt="Uma câmera em um cruzamento contando ao vivo: carros esperando em uma zona e carros e motos cruzando uma linha, cada contagem uma tag" />
+            </div>
+            <p class="mt-10 text-xs text-muted">Vídeo: Amada44, <a class="underline" href="https://commons.wikimedia.org/wiki/File:A_intersection_with_traffic_in_Chiang_Mai,_Thailand.ogv" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons. A imagem acima está sob a mesma licença.</p>
+          </div>
+        </div>
+
+        <div id="console" class="mt-80 grid items-center gap-40 md:mt-112 lg:grid-cols-12 lg:gap-64">
+          <div class="lg:col-span-5">
+            <h3 class="heading text-2xl">Um console para o operador, em português e inglês</h3>
+            <p class="lead mt-12 text-base">Os valores chegam à tela assim que são lidos, e a cor fica só para o estado, como pede a ISA-101, para que o alarme seja a única coisa que se destaca.</p>
+            <ul class="ticks mt-24">
+              <li>A planta ou a foto do local, com as tags e seus alarmes sobre ela</li>
+              <li>Um modo tela de parede que alterna painéis e plantas na tela da sala de controle</li>
+              <li>Todas as páginas em português e inglês, pelo idioma do navegador</li>
+            </ul>
+          </div>
+          <div class="lg:col-span-7">
+            <div class="frame"><div class="frame-bar"><span></span><span></span><span></span></div>
+              <img loading="lazy" src="/static/images/lichen/plan-pt.webp" width="1242" height="760" alt="A planta de uma estação de tratamento com os valores ao vivo: bombas, filtros, reservatórios e a entrada de energia, dois deles em alarme" />
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -261,7 +297,7 @@
           </div>
         </div>
 
-        <div class="mt-72 grid gap-24 sm:grid-cols-2 lg:grid-cols-3 md:mt-96">
+        <div class="mt-72 grid gap-24 sm:grid-cols-2 lg:grid-cols-4 md:mt-96">
           <div class="card">
             <h3>Configure pelo celular</h3>
             <p>Dê um nome ao local, use o fuso horário do celular e adicione os equipamentos que o box encontra no Wi-Fi e na linha RS-485, ou escolha-os no catálogo.</p>
@@ -285,6 +321,14 @@
           <div class="card">
             <h3>Backup e atualização sozinhos</h3>
             <p>Backup toda noite em um disco USB, criptografado com a sua senha, e atualizações que voltam para a versão anterior quando a nova não se mantém no ar.</p>
+          </div>
+          <div class="card">
+            <h3>Cuida de si mesmo</h3>
+            <p>Disco, memória e temperatura do box são tags com alarmes, como as de qualquer equipamento. Um watchdog o reinicia se ele travar, e ele é testado sendo derrubado várias vezes enquanto grava.</p>
+          </div>
+          <div class="card">
+            <h3>Enxerga com as suas câmeras</h3>
+            <p>As mesmas câmeras e contagens do servidor, instaladas com uma palavra a mais no script de instalação e rodando no próprio box.</p>
           </div>
         </div>
 
@@ -395,6 +439,8 @@
             <li><a class="footer-link" href="#alarms">Alarmes</a></li>
             <li><a class="footer-link" href="#condition">Condição</a></li>
             <li><a class="footer-link" href="#automation">Automação</a></li>
+            <li><a class="footer-link" href="#vision">Câmeras</a></li>
+            <li><a class="footer-link" href="#console">Console</a></li>
             <li><a class="footer-link" href="#box">Lichen Box</a></li>
           </ul>
         </div>
